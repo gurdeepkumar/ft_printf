@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 22:11:15 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/10 17:11:27 by gukumar          ###   ########.fr       */
+/*   Updated: 2026/12/11 13:08:11 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int	ft_puthex(unsigned int n, char *base)
 {
 	char	buffer[8];
-	int 	ndx;
+	int		ndx;
 
 	ndx = 8;
 	if (n == 0)
