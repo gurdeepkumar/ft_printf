@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 21:00:34 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/10 17:10:43 by gukumar          ###   ########.fr       */
+/*   Updated: 2026/12/12 20:38:48 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,17 +14,23 @@
 
 int	ft_putchar(char c)
 {
-	return (write(1, &c, 1));
+	if (write(1, &c, 1) != 1)
+		return (-1);
+	return (1);
 }
 
 int	ft_putstr(char *str)
 {
-	int	len;
+	int	ndx;
 
 	if (str == NULL)
-		return (write(1, "(null)", 6));
-	len = 0;
-	while (str[len])
-		len++;
-	return (write(1, str, len));
+		str = "NULL";
+	ndx = 0;
+	while (str[ndx])
+	{
+		if (ft_putchar(str[ndx]) < 0)
+			return (-1);
+		ndx++;
+	}
+	return (ndx);
 }
