@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 21:00:34 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/12 20:38:48 by gukumar          ###   ########.fr       */
+/*   Updated: 2026/12/15 21:12:30 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ int	ft_putstr(char *str)
 	int	ndx;
 
 	if (str == NULL)
-		str = "NULL";
+		str = "(null)";
 	ndx = 0;
 	while (str[ndx])
 	{
